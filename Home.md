@@ -1,6 +1,12 @@
 Welcome to the Roboragi wiki! There's not a lot here yet.
 
 To-do:
+* Actually follow a standard with regard to variable names, function names and formatting
+* Improve code reuse
+* Make comment formatting less shit. No more building them up on the fly as a string
+* Update existing documentation here and on Reddit
+  * Add autodoc?
+  * Add autodoc for the Reddit wiki as well? Especially useful for synonyms.
 * Change PostgreSQL to something lightweight and portable (something like a document-based SQLite would be ideal - no need for a relational DB)
 * Add proper logging with meaningful data
   * On the exception side - stack track, time, comment id if relevant
