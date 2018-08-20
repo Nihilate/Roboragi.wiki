@@ -16,7 +16,7 @@ To-do:
   * Need to make it easy to tell when the HTML-scraped _data sources_ change and stuff starts failing
   * Integrate CI with Github
   * Once there's adequate test coverage, look into CD 
-* Standardise the data source code where possible - need to make it easier to add/extend
+* Standardise the "data source" code where possible - need to make it easier to add/extend new anime/manga databases
 * Change MAL's data source to use Jikan instead, then re-add them as a primary data source
 * Change all data sources to return a common objects
 * Store all responses and build up a database for fast response times/reduced strain on data sources
