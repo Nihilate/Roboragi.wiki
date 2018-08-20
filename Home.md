@@ -1,6 +1,7 @@
 Welcome to the Roboragi wiki! There's not a lot here yet.
 
 To-do:
+* **Do before any serious work!** Change the license! Affero GPL looks most appropriate. Goals = keep publicly usable derivative works open source
 * Actually follow a standard with regard to variable names, function names and formatting
 * Improve code reuse
 * Make comment formatting less shit. No more building them up on the fly as a string
