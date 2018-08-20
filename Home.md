@@ -19,7 +19,7 @@ To-do:
 * Standardise the "data source" code where possible - need to make it easier to add/extend new anime/manga databases
 * Change MAL's data source to use Jikan instead, then re-add them as a primary data source
 * Change all data sources to return a common objects - will make it much easier to format comments (just grab a bunch of the common object and "flatten")
-* Store all responses and build up a database for fast response times/reduced strain on data sources
+* Store all entries returned by the data sources and build up a "cache" database for faster response times/reduced strain on data sources/better resiliency if a source goes down (looking at you MAL)
   * Requires "common objects" as listed above
   * Will require a rework of the DBs and the way Roboragi searches - "cached" data can be updated infrequently (once a month for most entries, once a week for ongoing entries - either scheduled or on demand)
   * Add double metaphone searching to help with spelling mistakes? Requires cached data for searchability - existing data sources won't have the ability
