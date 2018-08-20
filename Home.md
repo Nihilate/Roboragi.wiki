@@ -18,11 +18,12 @@ To-do:
   * Once there's adequate test coverage, look into CD 
 * Standardise the "data source" code where possible - need to make it easier to add/extend new anime/manga databases
 * Change MAL's data source to use Jikan instead, then re-add them as a primary data source
-* Change all data sources to return a common objects
+* Change all data sources to return a common objects - will make it much easier to format comments (just grab a bunch of the common object and "flatten")
 * Store all responses and build up a database for fast response times/reduced strain on data sources
+  * Requires "common objects" as listed above
   * Will require a rework of the DBs and the way Roboragi searches - "cached" data can be updated infrequently (once a month for most entries, once a week for ongoing entries - either scheduled or on demand)
-  * Add double metaphone searching to help with spelling mistakes? Requires cached data for searchability
-  * Change the way manual synonyms/overrides are added/managed - too much work currently, would be easier to just add a single word to a "master database"
+  * Add double metaphone searching to help with spelling mistakes? Requires cached data for searchability - existing data sources won't have the ability
+  * Change the way manual synonyms/overrides are added/managed - way too much work currently, would be easier to just add a single word to a "master" database
     * Even better would be a way to have users suggest stuff themselves - maybe a website?
 * Mods being able to add themselves to the "active subreddits" list automatically would be neat.
 * Website with live stats would be nice - maybe expose Roboragi as an API?
