@@ -14,12 +14,12 @@ To-do:
   * On the Reddit side - comment id, time, what the comment being processed was and what was found by Roboragi
 * Add the ability for users to send a PM and delete or edit a comment of Roboragi's
 * Actually have unit/E2E tests
-  * Need to make it easy to tell when the HTML-scraped _data sources_ change and stuff starts failing
+  * Need to make it easy to tell when the HTML-scraped data sources change and stuff starts failing
   * Integrate CI with Github
   * Once there's adequate test coverage, look into CD 
 * Standardise the "data source" code where possible - need to make it easier to add/extend new anime/manga databases
 * Change MAL's data source to use Jikan instead, then re-add them as a primary data source
-* Change all data sources to return a common objects - will make it much easier to format comments (just grab a bunch of the common object and "flatten")
+* Change all data sources to return a common object - will make it much easier to format comments (just grab a bunch of the common object and "flatten")
 * Store all entries returned by the data sources and build up a "cache" database for faster response times/reduced strain on data sources/better resiliency if a source goes down (looking at you MAL)
   * Requires "common objects" as listed above
   * Will require a rework of the DBs and the way Roboragi searches - "cached" data can be updated infrequently (once a month for most entries, once a week for ongoing entries - either scheduled or on demand)
