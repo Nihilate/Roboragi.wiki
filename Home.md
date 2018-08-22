@@ -33,3 +33,4 @@ To-do:
 * Having everything spun up and running in Docker would be _super_ cool - need to make it easier/cheaper to deploy/run - cloud-hosted VM not economically viable long-term.
   * Would be nice for other people wanting to learn from Roboragi - too hard to spin up casually atm
 * Would be nice to bundle the "search" code as a Python library for others to use.
+* Add the ability for Roboragi to process images _on request_ and respond with what he thinks it is
