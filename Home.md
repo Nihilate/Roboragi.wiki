@@ -4,7 +4,6 @@ This will be cleaned up and moved into a project soon.
 
 To-do:
 * Improve code reuse
-* Make comment formatting less shit. No more building them up on the fly as a string
 * Update existing documentation here and on Reddit
   * Add autodoc? https://readthedocs.org/?
   * Add autodoc for the Reddit wiki as well? Especially useful for synonyms.
