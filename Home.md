@@ -3,8 +3,6 @@ Welcome to the Roboragi wiki! There's not a lot here yet.
 This will be cleaned up and moved into a project soon.
 
 To-do:
-* ~**Do before any serious work!** Change the license! Affero GPL looks most appropriate. Goals = keep publicly usable derivative works open source~
-* Actually follow a standard with regard to variable names, function names and formatting
 * Improve code reuse
 * Make comment formatting less shit. No more building them up on the fly as a string
 * Update existing documentation here and on Reddit
@@ -20,7 +18,6 @@ To-do:
   * Integrate CI with Github
   * Once there's adequate test coverage, look into CD 
 * Standardise the "data source" code where possible - need to make it easier to add/extend new anime/manga databases
-* Change MAL's data source to use Jikan instead, then re-add them as a primary data source
 * Change all data sources to return a common object - will make it much easier to format comments (just grab a bunch of the common object and "flatten")
 * Store all entries returned by the data sources and build up a "cache" database for faster response times/reduced strain on data sources/better resiliency if a source goes down (looking at you MAL)
   * Requires "common objects" as listed above
