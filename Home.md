@@ -21,5 +21,4 @@ To-do:
 * Website with live stats would be nice - maybe expose Roboragi as an API?
 * Weekly stats posts (trending, on the rise, lowering etc). Most recent stats link should be in signature
 * Proper documentation would be nice
-* Would be nice to bundle the "search" code as a Python library for others to use.
 * Add the ability for Roboragi to process images _on request_ and respond with what he thinks it is
